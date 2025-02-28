@@ -1,0 +1,168 @@
+header{
+    height: 50px;
+    background-color: gray;
+    margin: 0;
+}
+
+p, h1{
+    margin: 0;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.link-button{
+    padding: 8px 10px;
+    background-color: gray;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+.header-left {
+    float: left;
+    width: 40%;
+}
+
+.brand{
+    margin: 10px;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 25px;
+    color: #ffffff;
+}
+
+.header-right{
+    float: left;
+    width: 40%;
+}
+
+.nav-bar{
+    margin: 5px;
+}
+
+.nav-item{
+    float: left;        
+    list-style: none;
+    padding: 5px 20px;
+}
+
+.nav-link{
+    text-decoration: none;
+    font-size: 24px;
+    color: white;
+}
+
+.nav-link:hover{
+    color: red ;
+}
+
+
+/* Common */
+
+.container{
+    min-height: 500px;
+}
+
+.row{
+    padding: 20px 0;
+    margin: 0 auto;
+}
+
+.user-list{
+    width: 50%;
+    margin: 0 auto;
+}
+
+
+.user-table{
+    width: 100%;    
+    margin-top: 20px;
+}
+
+
+/* User Form */
+
+.form-container{
+    margin: 20px 0;
+}
+
+.form-title{
+    text-align: center;
+}
+
+.user-form{
+    background-color: #ccc;
+    padding: 20px;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.form-group{
+    margin-bottom: 15px;
+}
+
+.form-control{
+    width: 100%;
+    font-size: 20px;
+    padding: 5px 0;
+}
+
+.success{
+    color: green;
+    font-size: 25px;
+    text-align: center;
+}
+
+.error{
+    color: red;
+    font-size: 25px;
+    text-align: center;
+}
+
+.validation-error{
+    width: 50%;
+    background-color: pink;
+    color: red;
+    margin: auto;
+    align-items: center;
+    padding: 5px;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.is-invalid{
+    border: 2px solid red;
+}
+
+.invalid-message{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    background-color:black; 
+    padding: 2px; 
+    color: white;
+}
