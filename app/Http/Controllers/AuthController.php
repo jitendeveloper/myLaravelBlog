@@ -14,7 +14,7 @@ class AuthController extends Controller
 
     public function login()
     {
-        if(View::exists('admin.logins')){
+        if(View::exists('admin.login')){
             return view('admin.login');    
         }
         else{

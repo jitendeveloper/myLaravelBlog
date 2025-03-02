@@ -43,3 +43,4 @@
 	</div>
 </div>
 @include('common.footer')
+
