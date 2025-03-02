@@ -23,6 +23,9 @@ Route::view('/', 'home');
 Route::get('users', [UserController::class, 'show']);
 Route::get('/add-user', [UserController::class, 'add_user']);
 Route::post('/add-user', [UserController::class, 'add_user']);
+Route::get('edit-user/{id}', [UserController::class, 'edit_user']);
+Route::post('update-user/{id}', [UserController::class, 'update_user']);
+Route::get('delete-user/{id}', [UserController::class, 'delete_user']);
 Route::get('login', [AuthController::class, 'login']);
 
 // Route::view('students', 'students');

@@ -12,7 +12,9 @@
 					<th>Name</th>
 					<th>Email</th>
 					<th>Mobile</th>
-					<th>Address</th>	
+					<th>Address</th>
+					<th></th>
+					<th></th>
 				</tr>
 
 				@foreach($userList as $user)
@@ -21,6 +23,12 @@
 						<td>{{$user->email}}</td>
 						<td>{{$user->mobile_number}}</td>
 						<td>{{$user->address}}</td>
+						<td>
+							<a href="/edit-user/{{ $user->id }}">Edit</a>
+						</td>
+						<td>
+							<a href="/delete-user/{{$user->id}}">Delete</a>
+						</td>
 					</tr>
 				@endforeach
 			</table>
