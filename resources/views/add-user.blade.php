@@ -5,24 +5,6 @@
 		<div class="form-container">
 			<h1 class="form-title">User Entry Form</h1>
 
-			@if(Session('success'))
-				<h3 class="success">{{Session('success')}}</h3>
-			@endif
-
-			@if(Session('error'))
-				<h3 class="error">{{Session('error')}}</h3>
-			@endif
-
-			@if($errors->any())
-				<div class="validation-error">
-					<ul>
-						@foreach($errors->all() as $error)
-							<li>{{ $error }}</li>
-						@endforeach
-					</ul>
-				</div>
-			@endif
-
 			<form class="user-form" action="/add-user" method="post">
 
 				@csrf

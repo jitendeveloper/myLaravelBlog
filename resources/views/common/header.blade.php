@@ -21,9 +21,28 @@
         <ul class="nav-bar">
             <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="/users">Users</a></li>
-            <li class="nav-item"><a class="nav-link" href="/add-user">Add Users</a></li>
+            <li class="nav-item"><a class="nav-link" href="/students">Students</a></li>
             <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
         </ul>
     </div>
     
 </header>
+
+
+@if(Session('success'))
+    <h3 class="success">{{Session('success')}}</h3>
+@endif
+
+@if(Session('error'))
+    <h3 class="error">{{Session('error')}}</h3>
+@endif
+
+@if($errors->any())
+    <div class="validation-error">
+        <ul>
+            @foreach($errors->all() as $error)
+                <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+@endif

@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\StudentController;
 
 /*
 |--------------------------------------------------------------------------
@@ -23,6 +24,14 @@ Route::get('users', [UserController::class, 'show']);
 Route::get('/add-user', [UserController::class, 'add_user']);
 Route::post('/add-user', [UserController::class, 'add_user']);
 Route::get('login', [AuthController::class, 'login']);
+
+// Route::view('students', 'students');
+Route::get('students', [StudentController::class, 'index']);
+Route::get('add-student', [StudentController::class, 'add_student']);
+Route::post('add-student', [StudentController::class, 'add_student']);
+Route::get('edit-student/{id}', [StudentController::class, 'edit_student']);
+Route::post('update-student/{id}', [StudentController::class, 'update_student']);
+Route::get('delete-student/{id}', [StudentController::class, 'delete_student']);
 
 // Route::get('/myhome/{name}', function($name) {
 //     return view('home', ['name' => $name]); // Pass data to view
